@@ -35,7 +35,7 @@ Le jalon 4 sépare l'usage personnel de la diffusion — voir [normes.md](./docs
 
 ## Ce que ce projet n'est pas
 
-**Ce n'est pas la solution au besoin de métrologie du [crabelab](../setup-labo/README.md).** Ce lab doit mesurer ses machines maintenant, avec du matériel du commerce. Les deux sujets avancent séparément et ne doivent pas se bloquer l'un l'autre.
+**Ce n'est pas la solution au besoin de métrologie du [crabelab](https://github.com/TheCrabe/setup-labo).** Ce lab doit mesurer ses machines maintenant, avec du matériel du commerce. Les deux sujets avancent séparément et ne doivent pas se bloquer l'un l'autre.
 
 ## Documentation
 
