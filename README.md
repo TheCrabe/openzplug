@@ -1,6 +1,8 @@
 # openzplug
 
 > Une **prise murale encastrée, Zigbee natif, à mesure de consommation, sous firmware libre**. Ce produit n'existe pas : le matériel équivalent est propriétaire, et les firmwares libres qui savent commander un relais et mesurer une puissance sont tous en WiFi.
+>
+> Les exigences sont arrêtées — voir [cahier-des-charges.md](./docs/cahier-des-charges.md). Deux d'entre elles n'ont aucun équivalent sur le marché : **rester passante tant qu'elle n'est pas appairée**, et **mesurer sa seule charge quel que soit le câblage amont**.
 
 ## Le trou dans l'offre
 
@@ -41,6 +43,7 @@ Le jalon 4 sépare l'usage personnel de la diffusion — voir [normes.md](./docs
 
 | Document | Contenu |
 |---|---|
+| [docs/cahier-des-charges.md](./docs/cahier-des-charges.md) | Les six exigences, ce que chacune impose, et ce qu'elles disqualifient déjà |
 | [docs/etat-de-l-art.md](./docs/etat-de-l-art.md) | Ce qui existe, pourquoi rien ne convient, et pourquoi le vide est là |
 | [docs/architecture.md](./docs/architecture.md) | Choix de SoC, de mesure, d'alimentation et de commutation |
 | [docs/normes.md](./docs/normes.md) | CE, LVD, CEM, certification Zigbee — ce qui est exigible et quand |

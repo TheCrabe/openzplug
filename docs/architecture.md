@@ -36,12 +36,32 @@ La consommation propre de l'appareil est un critère du projet, pas un détail :
 
 ## Commutation
 
-Relais dimensionné pour **16 A**, avec deux précautions :
+**Relais bistable, calibré 20 A.** Les deux qualificatifs viennent du [cahier des charges](./cahier-des-charges.md) et ne sont pas négociables.
 
-- Un relais annoncé 16 A en charge résistive ne tient pas 16 A en charge inductive ou capacitive. Le dimensionnement doit partir des charges réelles, pas de la valeur du catalogue.
+*Bistable*, parce que l'exigence E3 veut une prise passante tant qu'elle n'est pas appairée : un monostable normalement ouvert exige du courant pour conduire, ce qui rend l'objet inutilisable sans firmware. Le bistable conserve sa position sans consommer et se livre fermé. Bénéfice secondaire, il supprime la bobine maintenue sous tension et donc l'essentiel de la veille.
+
+*20 A*, parce que le calibre doit être **supérieur ou égal à celui du disjoncteur** du circuit, et que le logement cible est protégé à 20 A. Un 16 A n'y serait pas coordonné : le disjoncteur ne protégerait pas l'appareil.
+
+Deux précautions de dimensionnement subsistent :
+
+- Un relais annoncé pour un courant en charge résistive ne le tient pas en charge inductive ou capacitive. Partir des charges réelles, jamais de la valeur de catalogue.
 - Un **passage au zéro** limite l'arc et l'usure des contacts. Sans lui, la durée de vie d'un relais commutant régulièrement une charge lourde s'effondre.
 
-Le calibre du relais doit être **supérieur ou égal à celui du disjoncteur** protégeant le circuit — sinon le disjoncteur ne protège pas l'appareil.
+Enfin, un **bouton physique doit agir sur le relais hors du chemin logiciel** : un bistable laissé ouvert par un firmware planté garde une prise morte, et c'est le seul recours.
+
+## Bornier — la pièce qui décide de la métrologie
+
+L'exigence E5 — mesurer sa propre charge quel que soit le câblage amont — se joue entièrement ici.
+
+```
+                    ┌──── borne de passage ────► prise suivante (repiquage, NON mesuré)
+   Phase entrante ──┤
+                    └──── [shunt] ──── [relais] ──── socle de ce module (mesuré, commuté)
+```
+
+**Trois bornes par pôle au lieu de deux.** Le repiquage se raccorde en amont du shunt, ce qui rend le relevé indépendant de tout ce qui est câblé plus loin. C'est ce qu'aucun module du commerce ne propose, et c'est ce qui rend leurs mesures inexploitables sur un circuit repiqué.
+
+La terre, quand elle existe, traverse sans être commutée ni mesurée. Quand elle n'existe pas, la façade montée doit être la variante **2P** — jamais un socle 2P+T dont la broche ne serait raccordée à rien.
 
 ## Comportement attendu
 
