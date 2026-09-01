@@ -2,7 +2,7 @@
 
 > Les exigences du produit, arrêtées le 2026-08-31. Elles servent deux usages : concevoir cette prise, et servir de grille pour choisir un modèle du commerce en attendant qu'elle existe.
 
-## Les six exigences
+## Les exigences
 
 | # | Exigence | Nature |
 |---|---|---|
@@ -78,9 +78,9 @@ E5 et E7 poussent toutes deux au volume, E4 le contraint. **C'est ici que le pro
 | Shelly 1PM Gen4 | E7 (16 A), E5 (deux bornes), E1 (sélecteur inaccessible), E4 (module, pas prise) |
 | Shelly 1PM Mini Gen3/Gen4 | E7 (8 A), plus les mêmes |
 | Schneider Wiser Odace `S520559` | E7 (16 A), E5, E6 (socle 2P+T uniquement) |
-| Prises enfichables Zigbee | E4 (non encastrables) — mais satisfont E1, E2, E3, E5 et E6 |
+| Prises enfichables Zigbee | **E4 seule** — E7 ne s'y applique pas, un appareil enfichable n'étant pas inséré dans l'installation fixe |
 
-La dernière ligne explique la stratégie provisoire : **l'enfichable est le seul format qui satisfasse cinq exigences sur six aujourd'hui**, en n'échouant que sur le format. C'est ce qui équipe le laboratoire pendant que ce projet avance.
+La dernière ligne explique la stratégie provisoire : **l'enfichable satisfait six exigences sur sept**, en n'échouant que sur E4. C'est ce qui équipe le laboratoire pendant que ce projet avance — voir la grille d'achat dans [prises.md](https://github.com/TheCrabe/setup-labo/blob/master/home-assistant/prises.md).
 
 ---
 
