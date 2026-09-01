@@ -51,3 +51,5 @@ Le jalon 4 sépare l'usage personnel de la diffusion — voir [normes.md](./docs
 ## État
 
 **Jalon 1 non commencé.** Rien n'est écrit, rien n'est commandé.
+
+**Le nom est provisoire.** Une piste en lien avec [Atoll](https://github.com/TheCrabe) reste à trancher, autour des poissons de banc — un banc n'a pas de chef, chaque individu ne suit que ses voisins, et l'ensemble survit à la perte de n'importe lequel : c'est la description d'un réseau maillé Zigbee.
